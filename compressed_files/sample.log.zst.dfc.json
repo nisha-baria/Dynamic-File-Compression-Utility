@@ -1,0 +1,9 @@
+{
+  "source": "C:\\Users\\Admin\\Desktop\\Dynamic File Compression Utility\\input_files\\sample.log",
+  "output": "C:\\Users\\Admin\\Desktop\\Dynamic File Compression Utility\\compressed_files\\sample.log.zst",
+  "codec": "zstd",
+  "level": 6,
+  "sha256": "0a6fa4b625135f457c20ff251a5f52831395f1b36c3aee6f8228084a8ccdaf73",
+  "orig_bytes": 84,
+  "out_bytes": 79
+}
